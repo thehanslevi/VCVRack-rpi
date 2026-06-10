@@ -4,7 +4,7 @@ VCV Rack build instructions and patch for Raspberry Pi
 ## Install Dependencies
 First, you will need to install dependencies.
     
-    sudo apt-get install unzip git gdb curl cmake libx11-dev libglu1-mesa-dev libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev zlib1g-dev libasound2-dev libgtk2.0-dev libgtk-3-dev libjack-jackd2-dev jq zstd libpulse-dev pkg-config markdown autoge
+    sudo apt-get install unzip git gdb curl cmake libx11-dev libglu1-mesa-dev libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev zlib1g-dev libasound2-dev libgtk2.0-dev libgtk-3-dev libjack-jackd2-dev jq zstd libpulse-dev pkg-config markdown autogen
 
 ## Build instructions
 clone this repo
